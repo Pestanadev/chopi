@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "nome": "Alexandre",
+      "email": "alexandre@gmail.com",
+      "permissoes": "colaborador",
+      "password": "2134",
+      "id": 3
+    },
+    {
+      "nome": "Rony",
+      "email": "rony@gmail",
+      "permissoes": "admin",
+      "password": "123456",
+      "id": 5
+    },
+    {
+      "email": "ronys@gmail.com",
+      "password": "$2a$10$chBGP8KOWv6UuejdIR1eueB.wahKEAoo9ScIlOUGXPifRgIQjTzTm",
+      "nome": "ComputadorAtual",
+      "permissoes": "admin",
+      "id": 6
+    },
+    {
+      "nome": "Felipe",
+      "email": "felipe@gmail.com",
+      "permissoes": "admin",
+      "password": "$2a$10$vqockf1Wf1r.ogyVr7iC1etekJ2Dt.edCZLw48kWgu0CO7JFIPH1O",
+      "id": 7
+    },
+    {
+      "email": "hugo@gmail.com",
+      "password": "$2a$10$fisO1HWHJI3A72fuioVkR.B5upOMAKjch3hfpjNk1MkOD102/qQF6",
+      "nome": "Hugo Souza",
+      "permissoes": "colaborador",
+      "id": 8
+    }
+  ]
+}
